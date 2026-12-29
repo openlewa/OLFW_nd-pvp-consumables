@@ -8,7 +8,13 @@ AddEventHandler('ox_inventory:usedItem', function(src, itemName)
         return
     end
 
-    if Config.WaterItems[itemName] then
-        TriggerClientEvent('nd-pvp-consumables:client:water', src)
+    if Config.DrinkItems[itemName] then
+        TriggerClientEvent('nd-pvp-consumables:client:drink', src)
+        return
+    end
+
+    local alcohol = Config.AlcoholItems[itemName]
+    if alcohol then
+        TriggerClientEvent('nd-pvp-consumables:client:alcohol', src, alcohol)
     end
 end)
