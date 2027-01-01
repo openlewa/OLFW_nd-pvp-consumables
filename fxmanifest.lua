@@ -3,6 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'nd-pvp-consumables'
+author 'openlewa'
 description 'Food heals, drinks fill stamina/focus, alcohol uses ND_Status. Focus slow-mo is key-activated.'
 version '1.0.0'
 
